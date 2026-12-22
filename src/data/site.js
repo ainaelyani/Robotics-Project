@@ -27,9 +27,13 @@ export const videos = {
     number: 1,
     route: '#/junior',
     level: 'Junior School (ages 13-15)',
-    title: '[Video 1 title]',
-    description: '[Short description of Video 1 and who it is for.]',
-    src: '', // TODO (Video 1 owner): put your video link or file path here
+    title: 'Which Way Is the Robot Facing?',
+    description:
+      'A human robot, a paper arrow and a few simple commands. Learn the difference between ' +
+      'where a robot is (position) and which way it faces (orientation), with no maths.',
+    // TODO: when the video is ready, put it in public/assets/video1.mp4 and set
+    // src: 'assets/video1.mp4'. Keep it offline-friendly (local MP4).
+    src: '',
   },
   highSchool: {
     number: 2,
