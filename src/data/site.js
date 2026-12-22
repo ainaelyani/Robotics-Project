@@ -1,0 +1,53 @@
+// ============================================================
+//  SHARED SITE DATA - each member edits their own entry here.
+// ============================================================
+
+export const project = {
+  title: 'Frames & Orientation',
+  subtitle: 'How does a robot know where it is facing, and where it will end up?',
+  course: 'CSC4702 - Semester 1, 2026/2027',
+};
+
+// TODO: replace with real names and matric numbers.
+export const team = [
+  { name: '[Member 1 name]', matric: '[Matric no.]' },
+  { name: '[Member 2 name]', matric: '[Matric no.]' },
+  { name: '[Member 3 name]', matric: '[Matric no.]' },
+  { name: '[Member 4 name]', matric: '[Matric no.]' },
+  { name: '[Member 5 name]', matric: '[Matric no.]' },
+  { name: '[Member 6 name]', matric: '[Matric no.]' },
+];
+
+// `src` can be:
+//   - ''                         -> shows a "video coming soon" placeholder
+//   - 'assets/video1.mp4'        -> a local file in public/assets/ (works offline)
+//   - 'https://youtu.be/XXXXXXX' -> a YouTube link (unlisted is fine; needs internet)
+export const videos = {
+  junior: {
+    number: 1,
+    route: '#/junior',
+    level: 'Junior School (ages 13-15)',
+    title: '[Video 1 title]',
+    description: '[Short description of Video 1 and who it is for.]',
+    src: '', // TODO (Video 1 owner): put your video link or file path here
+  },
+  highSchool: {
+    number: 2,
+    route: '#/high-school',
+    level: 'High School / Pre-University',
+    title: 'Where Will the Robot End Up?',
+    description:
+      'An animated video explaining how a robot finds its final position (x, y) after facing an ' +
+      'angle θ and moving a distance d, using trigonometry (x = d cos θ, y = d sin θ), with a ' +
+      'worked example and a mini challenge.',
+    src: '', // TODO: put the Video 2 link or file path here
+  },
+  undergraduate: {
+    number: 3,
+    route: '#/undergraduate',
+    level: 'Undergraduate & Professional',
+    title: '[Video 3 title]',
+    description: '[Short description of Video 3 and who it is for.]',
+    src: '', // TODO (Video 3 owner): put your video link or file path here
+  },
+};
