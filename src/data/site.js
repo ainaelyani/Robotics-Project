@@ -10,7 +10,7 @@ export const project = {
 
 // TODO: replace with real names and matric numbers.
 export const team = [
-  { name: '[Member 1 name]', matric: '[Matric no.]' },
+  { name: 'Nuraina Elyani Khairul Ashwad', matric: '223230' },
   { name: '[Member 2 name]', matric: '[Matric no.]' },
   { name: '[Member 3 name]', matric: '[Matric no.]' },
   { name: '[Member 4 name]', matric: '[Matric no.]' },
