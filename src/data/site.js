@@ -12,7 +12,7 @@ export const project = {
 export const team = [
   { name: 'Nuraina Elyani Khairul Ashwad', matric: '223230' },
   { name: 'Siti Fatimah Binti Saniy Wong', matric: '223846' },
-  { name: '[Member 3 name]', matric: '[Matric no.]' },
+  { name: 'Qurratun Aina Sakinah', matric: '222698' },
   { name: '[Member 4 name]', matric: '[Matric no.]' },
   { name: '[Member 5 name]', matric: '[Matric no.]' },
   { name: '[Member 6 name]', matric: '[Matric no.]' },
@@ -44,7 +44,7 @@ export const videos = {
       'An animated video explaining how a robot finds its final position (x, y) after facing an ' +
       'angle θ and moving a distance d, using trigonometry (x = d cos θ, y = d sin θ), with a ' +
       'worked example and a mini challenge.',
-    src: '', // TODO: put the Video 2 link or file path here
+    src: 'assets/Robotic Highschool.mp4', // TODO: put the Video 2 link or file path here
   },
   undergraduate: {
     number: 3,
