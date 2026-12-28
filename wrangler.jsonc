@@ -1,0 +1,8 @@
+{
+  // Cloudflare Workers config: serves the built site in dist/ as static files.
+  "name": "frames-orientation",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist"
+  }
+}
