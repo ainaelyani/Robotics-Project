@@ -1,6 +1,6 @@
 import { endPoint, fmt, toRad } from './math.js';
 
-function Matrix({ rows, className }) {
+export function Matrix({ rows, className }) {
   return (
     <span className={`matrix ${className || ''}`}>
       {rows.map((r, i) => (

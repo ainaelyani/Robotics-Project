@@ -50,8 +50,11 @@ export const videos = {
     number: 3,
     route: '#/undergraduate',
     level: 'Undergraduate & Professional',
-    title: '[Video 3 title]',
-    description: '[Short description of Video 3 and who it is for.]',
-    src: '', // TODO (Video 3 owner): put your video link or file path here
+    title: 'Position and Orientation: Rotation Matrices and Reference Frames',
+    description: 
+    'An educational video explaining robot position and orientation using rotation matrices ' +
+    'and reference frames. It covers coordinate transformations, homogeneous transformation ' +
+    'matrices, and spatial mapping with real worked examples.',
+    src: 'assets/Robotic Undergraduate.mp4', // TODO (Video 3 owner): put your video link or file path here
   },
 };

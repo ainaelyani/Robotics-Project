@@ -387,3 +387,19 @@ input[type="range"] { width: 100%; }
   .jr-move, .jr-spin, .jr-wall, .jr-answer { transition: none; }
   .jr-badge.flash { animation: none; background: var(--jr-glow); }
 }
+
+/* ===== Undergraduate page (Video 3) ===== */
+.ug-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 18px; }
+.ug-range-x { accent-color: var(--c-x); }
+.ug-range-y { accent-color: var(--c-y); }
+.ug-leg { stroke-width: 3; stroke-dasharray: 2 6; }
+.ug-axis-x line, .ug-axis-y line { stroke-width: 3; }
+.ug-axis-x line { stroke: var(--c-x); }
+.ug-axis-y line { stroke: var(--c-y); }
+.ug-axis-x text, .ug-axis-y text { font: italic 700 14px Georgia, serif; paint-order: stroke; stroke: #fdfcf8; stroke-width: 4px; stroke-linejoin: round; }
+.ug-axis-x text, .ug-head-x { fill: var(--c-x); }
+.ug-axis-y text, .ug-head-y { fill: var(--c-y); }
+.ug-cup rect { fill: #7048d0; stroke: var(--dark); stroke-width: 1.5; }
+.ug-cup .handle { fill: none; stroke: var(--dark); stroke-width: 2; }
+.ug-formula { justify-content: center; }
+.ug-next { margin-top: 18px; }

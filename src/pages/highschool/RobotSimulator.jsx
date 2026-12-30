@@ -1,19 +1,19 @@
 import { useEffect, useRef, useState } from 'react';
 import { endPoint, fmt, quadrantNote, toRad } from './math.js';
 
-const SIZE = 520;
+export const SIZE = 520;
 const C = SIZE / 2;
 const RANGE = 12; // grid shows -12 .. 12 units
 const S = (SIZE / 2 - 10) / RANGE; // pixels per unit
-const px = (x) => C + x * S;
-const py = (y) => C - y * S;
+export const px = (x) => C + x * S;
+export const py = (y) => C - y * S;
 
 const D_MAX = 10;
 const PRESETS = [0, 30, 45, 60, 90, 135, 180, 225, 270, 315];
 const ease = (t) => (t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2);
 const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
 
-function Grid() {
+export function Grid() {
   const lines = [];
   for (let i = -RANGE; i <= RANGE; i++) {
     const major = i % 2 === 0;
@@ -108,7 +108,7 @@ function Triangle({ x, y, d }) {
   );
 }
 
-function Robot({ x, y, heading }) {
+export function Robot({ x, y, heading }) {
   return (
     <g transform={`translate(${px(x)} ${py(y)}) rotate(${-heading})`} className="robot">
       <rect x="-9" y="-13" width="14" height="4" rx="1.5" className="wheel" />
