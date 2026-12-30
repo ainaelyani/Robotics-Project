@@ -13,7 +13,7 @@ export const team = [
   { name: 'Nuraina Elyani Khairul Ashwad', matric: '223230' },
   { name: 'Siti Fatimah Binti Saniy Wong', matric: '223846' },
   { name: 'Qurratun Aina Sakinah', matric: '222698' },
-  { name: '[Member 4 name]', matric: '[Matric no.]' },
+  { name: 'Mohamad Danial Asyraaf Bin Mohd Hamzani', matric: 'SA00021' },
   { name: '[Member 5 name]', matric: '[Matric no.]' },
   { name: '[Member 6 name]', matric: '[Matric no.]' },
 ];
@@ -32,8 +32,8 @@ export const videos = {
       'A human robot, a paper arrow and a few simple commands. Learn the difference between ' +
       'where a robot is (position) and which way it faces (orientation), with no maths.',
     // TODO: when the video is ready, put it in public/assets/video1.mp4 and set
-    // src: 'assets/video1.mp4'. Keep it offline-friendly (local MP4).
-    src: '',
+    src: 'assets/Robot_vid.mp4'
+    
   },
   highSchool: {
     number: 2,
