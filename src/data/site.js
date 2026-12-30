@@ -8,14 +8,14 @@ export const project = {
   course: 'CSC4702 - Semester 1, 2026/2027',
 };
 
-// TODO: replace with real names and matric numbers.
+// Optional: add role: '...' to a member to show their contribution on the Reflection page.
 export const team = [
   { name: 'Nuraina Elyani Khairul Ashwad', matric: '223230' },
   { name: 'Siti Fatimah Binti Saniy Wong', matric: '223846' },
   { name: 'Qurratun Aina Sakinah', matric: '222698' },
   { name: 'Mohamad Danial Asyraaf Bin Mohd Hamzani', matric: 'SA00021' },
-  { name: '[Member 5 name]', matric: '[Matric no.]' },
-  { name: '[Member 6 name]', matric: '[Matric no.]' },
+  { name: 'Muhammad Arif Omar bin Akashah', matric: '222580' },
+  { name: 'Ahmad Ilham Zuhairi bin Mohd Haiza', matric: '222592' },
 ];
 
 // `src` can be:
@@ -27,34 +27,35 @@ export const videos = {
     number: 1,
     route: '#/junior',
     level: 'Junior School (ages 13-15)',
+    audience: 'Learners aged 13 to 15 who are new to robotics. No maths needed.',
     title: 'Which Way Is the Robot Facing?',
     description:
       'A human robot, a paper arrow and a few simple commands. Learn the difference between ' +
       'where a robot is (position) and which way it faces (orientation), with no maths.',
-    // TODO: when the video is ready, put it in public/assets/video1.mp4 and set
-    src: 'assets/Robot_vid.mp4'
-    
+    src: 'assets/Robot_vid.mp4',
   },
   highSchool: {
     number: 2,
     route: '#/high-school',
     level: 'High School / Pre-University',
+    audience: 'High school and pre-university students who know basic trigonometry (sin and cos).',
     title: 'Where Will the Robot End Up?',
     description:
       'An animated video explaining how a robot finds its final position (x, y) after facing an ' +
       'angle θ and moving a distance d, using trigonometry (x = d cos θ, y = d sin θ), with a ' +
       'worked example and a mini challenge.',
-    src: 'assets/Robotic Highschool.mp4', // TODO: put the Video 2 link or file path here
+    src: 'assets/Robotic Highschool.mp4',
   },
   undergraduate: {
     number: 3,
     route: '#/undergraduate',
     level: 'Undergraduate & Professional',
+    audience: 'International undergraduates and professionals who are comfortable with vectors and matrices.',
     title: 'Position and Orientation: Rotation Matrices and Reference Frames',
     description: 
     'An educational video explaining robot position and orientation using rotation matrices ' +
     'and reference frames. It covers coordinate transformations, homogeneous transformation ' +
     'matrices, and spatial mapping with real worked examples.',
-    src: 'assets/Robotic Undergraduate.mp4', // TODO (Video 3 owner): put your video link or file path here
+    src: 'assets/Robotic Undergraduate.mp4',
   },
 };

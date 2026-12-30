@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import Layout from './components/Layout.jsx';
 import Home from './pages/Home.jsx';
 import VideoGallery from './pages/VideoGallery.jsx';
+import Interactive from './pages/Interactive.jsx';
 import Junior from './pages/Junior.jsx';
 import HighSchool from './pages/HighSchool.jsx';
 import Undergraduate from './pages/Undergraduate.jsx';
@@ -11,6 +12,7 @@ import Reflection from './pages/Reflection.jsx';
 const ROUTES = {
   '/': Home,
   '/videos': VideoGallery,
+  '/interactive': Interactive,
   '/junior': Junior,
   '/high-school': HighSchool,
   '/undergraduate': Undergraduate,

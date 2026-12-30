@@ -2,8 +2,15 @@
 //  REFLECTION PAGE
 // =============================================================
 
+import { project, team } from '../data/site.js';
+
 const REFERENCES = [
   'CSC4702: Robotic System Development, lecture slides.',
+];
+
+const FURTHER_READING = [
+  'Craig, J. J. (2018). Introduction to Robotics: Mechanics and Control (4th ed.). Pearson.',
+  'Lynch, K. M., & Park, F. C. (2017). Modern Robotics: Mechanics, Planning, and Control. Cambridge University Press.',
 ];
 
 export default function Reflection() {
@@ -91,11 +98,33 @@ export default function Reflection() {
       </section>
 
       <section className="section">
-        <p className="kicker">03 / References</p>
+        <p className="kicker">03 / Acknowledgments</p>
+        <h2 className="display small">Contributors and thanks</h2>
+        <div className="prose">
+          <p>This platform and its three videos were made by our {project.course} group:</p>
+          <ul className="list">
+            {team.map((m) => (
+              <li key={m.matric}><strong>{m.name}</strong>{m.role && <>: {m.role}</>}</li>
+            ))}
+          </ul>
+          <p>
+            We thank our CSC4702 lecturer for the project brief and course materials. The website is
+            built with the open-source tools React and Vite, and uses the Space Grotesk and
+            JetBrains Mono fonts.
+          </p>
+        </div>
+      </section>
+
+      <section className="section">
+        <p className="kicker">04 / References</p>
         <h2 className="display small">Sources</h2>
         <ol className="list refs">
           {REFERENCES.map((r) => <li key={r}>{r}</li>)}
         </ol>
+        <h3>Further reading</h3>
+        <ul className="list refs">
+          {FURTHER_READING.map((r) => <li key={r}>{r}</li>)}
+        </ul>
       </section>
     </>
   );

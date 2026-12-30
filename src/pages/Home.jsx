@@ -28,7 +28,7 @@ export default function Home() {
       <section className="hero band dark">
         <div className="hero-grid">
           <div>
-            <p className="kicker lime"><span className="dot" /> Robotics / {project.course}</p>
+            <p className="kicker lime"><span className="dot" /> {project.title} / {project.course}</p>
             <h1 className="hero-title">
               How does a robot know<br /><span className="lime">where it's facing?</span>
             </h1>

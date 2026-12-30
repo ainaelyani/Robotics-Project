@@ -403,3 +403,13 @@ input[type="range"] { width: 100%; }
 .ug-cup .handle { fill: none; stroke: var(--dark); stroke-width: 2; }
 .ug-formula { justify-content: center; }
 .ug-next { margin-top: 18px; }
+
+/* ===== Interactive Learning page ===== */
+.rot-start { stroke: #6b7068; stroke-width: 2; stroke-dasharray: 6 5; }
+.rot-now { stroke: var(--blue); stroke-width: 5; }
+.rot-head { fill: var(--blue); }
+.rot-key { margin: 8px 0 0; text-align: center; }
+.rot-matrix { margin: 0; }
+
+/* Reflection page: space after lists */
+.prose .list + p, .refs + h3 { margin-top: 1.2em; }

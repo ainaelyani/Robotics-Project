@@ -3,6 +3,7 @@ import { project } from '../data/site.js';
 const NAV = [
   { href: '#/', label: 'Home', match: '/' },
   { href: '#/videos', label: 'Videos', match: '/videos' },
+  { href: '#/interactive', label: 'Interactive', match: '/interactive' },
   { href: '#/junior', label: 'Junior', match: '/junior' },
   { href: '#/high-school', label: 'High School', match: '/high-school' },
   { href: '#/undergraduate', label: 'Undergraduate', match: '/undergraduate' },

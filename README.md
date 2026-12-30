@@ -15,6 +15,7 @@ npm run build      # produces dist/index.html (submit / open this)
 |---|---|
 | Team names, matric numbers, **video links** | `src/data/site.js` |
 | Home page | `src/pages/Home.jsx` |
+| Interactive Learning page | `src/pages/Interactive.jsx` |
 | Video 1: Junior School | `src/pages/Junior.jsx` |
 | Video 2: High School (simulator, worked example, challenge) | `src/pages/HighSchool.jsx`, `src/pages/highschool/` |
 | Video 3: Undergraduate | `src/pages/Undergraduate.jsx` |

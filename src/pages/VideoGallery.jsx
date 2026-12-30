@@ -19,6 +19,7 @@ export default function VideoGallery() {
             <VideoPlayer video={v} />
             <span className="badge">Video {v.number} · {v.level}</span>
             <h3>{v.title}</h3>
+            <p><strong>Who it is for:</strong> {v.audience}</p>
             <p>{v.description}</p>
             <a href={v.route}>Go to the learning page →</a>
           </article>
